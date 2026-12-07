@@ -1,4 +1,17 @@
 const capsuleItems = [
+  {"name":"Rüschenbluse aus Chiffon","detail":"locker geschnitten","icon":"○","color":"#a9a8a3","tags":[],"productUrl":"https://de.shein.com/Fr%C3%BChling-Herbst-R%C3%BCschenbesatz-Chiffon-lockere-Bluse,-minimalistischer-Date-Stil,-t%C3%A4gliche-Arbeitskleidung,-elegant,-Weihnachten,-Neujahr,-leichter-Stoff-p-561331019.html"},
+  {"name":"Brauner Stehkragenpullover","detail":"SHEIN Tall · Seitenschlitze","icon":"⌁","color":"#765343","tags":["dark","layer"],"productUrl":"https://de.shein.com/SHEIN-Tall-Damen-einfarbiger-Stehkragen-Schulterabfall-Langarm-Seitenschlitz-Saum-lockerer-l%C3%A4ssiger-Pullover-Herbst-Braun-Thanksgiving-Brunch-St%C3%A4dtetrip-Alltag-p-191236651.html"},
+  {"name":"Stehkragenpullover mit asymmetrischem Saum","detail":"cottnline · locker · Seitenschlitz","icon":"⌁","color":"#a9a8a3","tags":["layer"],"productUrl":"https://de.shein.com/cottnline-Stehkragen,-asymmetrischer-Saum,-Schlitz,-locker,-Dropped-Shoulder,-Langarm-Pullover-p-24739210.html"},
+  {"name":"Stehkragenpullover mit Vokuhila-Saum","detail":"cottnline · vorne kurz, hinten lang","icon":"⌁","color":"#a9a8a3","tags":["layer"],"productUrl":"https://de.shein.com/cottnline-Lang%C3%A4rmliger-Damenpullover-Mit-Stehkragen-Und-Tiefer-Schulterpartie,-Vorne-Kurz,-Hinten-Lang-p-24739188.html"},
+  {"name":"Weiße Spitzenbluse","detail":"Stehkragen · Laternenärmel","icon":"○","color":"#f4f2ee","tags":["light"],"productUrl":"https://de.shein.com/Damen-elegante-wei%C3%9Fe-Spitzenbluse,-Vintage-Stehkragen-Latern%C3%A4rmel-einfarbiger-Webstoff-Spitzeneinsatz-Knopfverschluss-vorne,-elegant-f%C3%BCr-B%C3%BCro,-Alltag,-Date,-Flughafen,-Urlaub,-Fr%C3%BChling-Sommer-p-410664827.html"},
+  {"name":"Burgunderroter Stehkragenpullover","detail":"EURMUSE · langarm","icon":"⌁","color":"#67333e","tags":["dark","layer"],"productUrl":"https://de.shein.com/EURMUSE-Damen-einfarbiger-Stehkragen-Langarm-Pullover,-l%C3%A4ssig-f%C3%BCr-den-t%C3%A4glichen-Gebrauch,-Reisen,-Herbst,-Weihnachtszeit-und-Silvester-Outfit-in-Burgunderrot-p-44929840.html"},
+  {"name":"Schwarze Straight-Leg-Jeans","detail":"hohe Taille · gerades Bein","icon":"♢","color":"#242625","tags":["dark"],"productUrl":"https://de.shein.com/Damen-L%C3%A4ssig-Gerade-geschnittene-Jeans,-vielseitig-und-bequem-f%C3%BCr-den-t%C3%A4glichen-Gebrauch-Schwarz-Fr%C3%BChling,-hohe-Taille-Herbst-p-377981155.html"},
+  {"name":"Romper mit Zitronen und blauen Blumen","detail":"SHEIN LUNE · V-Ausschnitt · Taillengürtel","icon":"◉","color":"#8097ab","tags":["light"],"productUrl":"https://de.shein.com/SHEIN-LUNE-Damen-V-Ausschnitt-Taillengegurteter-Lemon-Blau-Blumen-Muster-Romper,-geeignet-f%C3%BCr-Sommerurlaub-am-Strand-p-433650409.html"},
+  {"name":"Gestreifter Badeanzug","detail":"Swim Vcay · gedrehter Ausschnitt · Cut-out","icon":"◐","color":"#a9a8a3","tags":[],"productUrl":"https://de.shein.com/Swim-Vcay-Damen-Einteiliger-Badeanzug-mit-Streifen-Muster,-gedrehtem-Ausschnitt-und-Schnitt-vorne-f%C3%BCr-den-Sommer-am-Strand-p-32493672.html"},
+  {"name":"A-Linien-Rock von EMERY ROSE","detail":"unifarben · hohe Taille","icon":"◇","color":"#a9a8a3","tags":[],"productUrl":"https://de.shein.com/EMERY-ROSE-A-Linien-Damen-Rock-in-Unifarbe-mit-hoher-Taille-p-34718817.html"},
+  {"name":"Langer Plisseerock von Breezaya","detail":"unifarben · plissiert","icon":"◇","color":"#a9a8a3","tags":[],"productUrl":"https://de.shein.com/Breezaya-Women-Solid-Color-Pleated-Long-Simple-Elegant-Women-Skirt-p-33281017.html?main_attr=27_112"},
+  {"name":"Sommerkleid von Serisse","detail":"Metalldekor · Schlitz","icon":"◉","color":"#a9a8a3","tags":[],"productUrl":"https://de.shein.com/Serisse-Damen-Sommer-L%C3%A4ssig-Kleid-mit-Metalldekor-und-Hohlmuster-Schlitz-p-450535469.html"},
+  {"name":"V-Ausschnitt-Jumpsuit","detail":"SHEIN Frenchy · Taillengürtel","icon":"◉","color":"#a9a8a3","tags":[],"productUrl":"https://de.shein.com/SHEIN-Frenchy-Damen-minimalistische-V-Ausschnitt-Tailleng%C3%BCrtel-Jumpsuit,-geeignet-f%C3%BCr-Sommerurlaub-p-394403237.html"},
   { name: 'Oversized-Shirt „Good Things Take Time“', detail: 'INAWLY · Raglanärmel', icon: '○', color: '#a9a8a3', tags: ['light'] },
   { name: 'T-Shirt „Nicht in Stimmung“', detail: 'weiß · Baumwolle', icon: '○', color: '#f4f2ee', tags: ['light'] },
   { name: 'T-Shirt „Good Things Take Times“', detail: 'weiß · Baumwolle', icon: '○', color: '#f4f2ee', tags: ['light'] },
@@ -89,10 +102,13 @@ function categoryItems(key) { return [...defaultCategories[key].items, ...(saved
 
 function renderCapsule(filter = "all") {
   const grid = document.getElementById("capsuleGrid");
+  const count = document.querySelector(".stats strong");
+  if (count) count.textContent = capsuleItems.length;
   grid.innerHTML = capsuleItems.map(item => `
     <article class="capsule-card ${filter !== "all" && !item.tags.includes(filter) ? "hidden" : ""}">
       <span class="item-icon">${item.icon}</span>
       <h3>${item.name}</h3><p>${item.detail}</p>
+      ${item.productUrl ? `<a href="${item.productUrl}" target="_blank" rel="noopener noreferrer" aria-label="${item.name} bei SHEIN ansehen">Bei SHEIN ansehen</a>` : ""}
       <span class="swatch" style="background:${item.color}"></span>
     </article>`).join("");
 }
